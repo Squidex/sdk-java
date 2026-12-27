@@ -49,7 +49,7 @@ import com.squidex.api.core.JSON;
 /**
  * TransferToTeamDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class TransferToTeamDto {
   public static final String SERIALIZED_NAME_TEAM_ID = "teamId";
   @SerializedName(SERIALIZED_NAME_TEAM_ID)
@@ -146,14 +146,6 @@ public class TransferToTeamDto {
       if (jsonElement == null) {
         if (!TransferToTeamDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in TransferToTeamDto is not found in the empty JSON string", TransferToTeamDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!TransferToTeamDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `TransferToTeamDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();

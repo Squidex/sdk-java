@@ -48,7 +48,7 @@ import com.squidex.api.core.JSON;
 /**
  * RenameAssetFolderDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class RenameAssetFolderDto {
   public static final String SERIALIZED_NAME_FOLDER_NAME = "folderName";
   @SerializedName(SERIALIZED_NAME_FOLDER_NAME)
@@ -135,14 +135,6 @@ public class RenameAssetFolderDto {
       if (jsonElement == null) {
         if (!RenameAssetFolderDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in RenameAssetFolderDto is not found in the empty JSON string", RenameAssetFolderDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!RenameAssetFolderDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `RenameAssetFolderDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

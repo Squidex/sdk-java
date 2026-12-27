@@ -49,8 +49,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * SlackRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class SlackRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_WEBHOOK_URL = "webhookUrl";
   @SerializedName(SERIALIZED_NAME_WEBHOOK_URL)
@@ -66,7 +68,7 @@ public class SlackRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The slack webhook url.
+   * Get webhookUrl
    * @return webhookUrl
    */
   @javax.annotation.Nonnull
@@ -83,7 +85,7 @@ public class SlackRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The text that is sent as message to slack.
+   * Get text
    * @return text
    */
   @javax.annotation.Nonnull
@@ -165,14 +167,6 @@ public class SlackRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!SlackRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in SlackRuleActionDto is not found in the empty JSON string", SlackRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!SlackRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `SlackRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

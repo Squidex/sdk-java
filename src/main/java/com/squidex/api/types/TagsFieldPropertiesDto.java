@@ -20,6 +20,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.squidex.api.types.FieldPropertiesDto;
+import com.squidex.api.types.FieldSearchMode;
 import com.squidex.api.types.TagsFieldEditor;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -55,7 +56,7 @@ import com.squidex.api.core.JSON;
 /**
  * TagsFieldPropertiesDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class TagsFieldPropertiesDto extends FieldPropertiesDto {
   public static final String SERIALIZED_NAME_DEFAULT_VALUES = "defaultValues";
   @SerializedName(SERIALIZED_NAME_DEFAULT_VALUES)
@@ -300,8 +301,11 @@ public class TagsFieldPropertiesDto extends FieldPropertiesDto {
     openapiFields.add("isRequired");
     openapiFields.add("isRequiredOnPublish");
     openapiFields.add("isHalfWidth");
+    openapiFields.add("isCreateOnly");
     openapiFields.add("editorUrl");
     openapiFields.add("tags");
+    openapiFields.add("searchMode");
+    openapiFields.add("searchPaths");
     openapiFields.add("fieldType");
     openapiFields.add("defaultValues");
     openapiFields.add("defaultValue");
@@ -326,14 +330,6 @@ public class TagsFieldPropertiesDto extends FieldPropertiesDto {
       if (jsonElement == null) {
         if (!TagsFieldPropertiesDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in TagsFieldPropertiesDto is not found in the empty JSON string", TagsFieldPropertiesDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!TagsFieldPropertiesDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `TagsFieldPropertiesDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

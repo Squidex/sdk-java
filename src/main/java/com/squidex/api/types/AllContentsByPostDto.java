@@ -52,7 +52,7 @@ import com.squidex.api.core.JSON;
 /**
  * AllContentsByPostDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class AllContentsByPostDto {
   public static final String SERIALIZED_NAME_IDS = "ids";
   @SerializedName(SERIALIZED_NAME_IDS)
@@ -108,7 +108,7 @@ public class AllContentsByPostDto {
   }
 
   /**
-   * The start of the schedule.
+   * The start time of the scheduled content period (see scheduledTo).
    * @return scheduledFrom
    */
   @javax.annotation.Nullable
@@ -125,7 +125,7 @@ public class AllContentsByPostDto {
   }
 
   /**
-   * The end of the schedule.
+   * The end time of the scheduled content period (see scheduledFrom).
    * @return scheduledTo
    */
   @javax.annotation.Nullable
@@ -295,14 +295,6 @@ public class AllContentsByPostDto {
       if (jsonElement == null) {
         if (!AllContentsByPostDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in AllContentsByPostDto is not found in the empty JSON string", AllContentsByPostDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!AllContentsByPostDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `AllContentsByPostDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();

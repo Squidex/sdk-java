@@ -48,8 +48,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * PrerenderRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class PrerenderRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_TOKEN = "token";
   @SerializedName(SERIALIZED_NAME_TOKEN)
@@ -65,7 +67,7 @@ public class PrerenderRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The prerender token from your account.
+   * Get token
    * @return token
    */
   @javax.annotation.Nonnull
@@ -82,7 +84,7 @@ public class PrerenderRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The url to recache.
+   * Get url
    * @return url
    */
   @javax.annotation.Nonnull
@@ -164,14 +166,6 @@ public class PrerenderRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!PrerenderRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in PrerenderRuleActionDto is not found in the empty JSON string", PrerenderRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!PrerenderRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `PrerenderRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

@@ -49,8 +49,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * NotificationRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class NotificationRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_USER = "user";
   @SerializedName(SERIALIZED_NAME_USER)
@@ -72,7 +74,7 @@ public class NotificationRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The user id or email.
+   * Get user
    * @return user
    */
   @javax.annotation.Nonnull
@@ -89,7 +91,7 @@ public class NotificationRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The text to send.
+   * Get text
    * @return text
    */
   @javax.annotation.Nonnull
@@ -106,7 +108,7 @@ public class NotificationRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The optional url to attach to the notification.
+   * Get url
    * @return url
    */
   @javax.annotation.Nullable
@@ -123,7 +125,7 @@ public class NotificationRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * An optional client name.
+   * Get client
    * @return client
    */
   @javax.annotation.Nullable
@@ -222,14 +224,6 @@ public class NotificationRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!NotificationRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in NotificationRuleActionDto is not found in the empty JSON string", NotificationRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!NotificationRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `NotificationRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

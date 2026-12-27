@@ -49,7 +49,7 @@ import com.squidex.api.core.JSON;
 /**
  * SchemaScriptsDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class SchemaScriptsDto {
   public static final String SERIALIZED_NAME_QUERY = "query";
   @SerializedName(SERIALIZED_NAME_QUERY)
@@ -69,6 +69,9 @@ public class SchemaScriptsDto {
   public static final String SERIALIZED_NAME_CHANGE = "change";
   @SerializedName(SERIALIZED_NAME_CHANGE)
   private String change;
+  public static final String SERIALIZED_NAME_INDEX = "index";
+  @SerializedName(SERIALIZED_NAME_INDEX)
+  private String index;
   public SchemaScriptsDto() {
   }
   public SchemaScriptsDto query(String query) {
@@ -173,6 +176,23 @@ public class SchemaScriptsDto {
   public void setChange(String change) {
     this.change = change;
   }
+  public SchemaScriptsDto index(String index) {
+    this.index = index;
+    return this;
+  }
+
+  /**
+   * The script that is executed when a content is indexed for the full text search.
+   * @return index
+   */
+  @javax.annotation.Nullable
+  public String getIndex() {
+    return index;
+  }
+
+  public void setIndex(String index) {
+    this.index = index;
+  }
 
 
   @Override
@@ -189,7 +209,8 @@ public class SchemaScriptsDto {
         Objects.equals(this.create, schemaScriptsDto.create) &&
         Objects.equals(this.update, schemaScriptsDto.update) &&
         Objects.equals(this.delete, schemaScriptsDto.delete) &&
-        Objects.equals(this.change, schemaScriptsDto.change);
+        Objects.equals(this.change, schemaScriptsDto.change) &&
+        Objects.equals(this.index, schemaScriptsDto.index);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -198,7 +219,7 @@ public class SchemaScriptsDto {
 
   @Override
   public int hashCode() {
-    return Objects.hash(query, queryPre, create, update, delete, change);
+    return Objects.hash(query, queryPre, create, update, delete, change, index);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -218,6 +239,7 @@ public class SchemaScriptsDto {
     sb.append("    update: ").append(toIndentedString(update)).append("\n");
     sb.append("    delete: ").append(toIndentedString(delete)).append("\n");
     sb.append("    change: ").append(toIndentedString(change)).append("\n");
+    sb.append("    index: ").append(toIndentedString(index)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -246,6 +268,7 @@ public class SchemaScriptsDto {
     openapiFields.add("update");
     openapiFields.add("delete");
     openapiFields.add("change");
+    openapiFields.add("index");
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>();
@@ -261,14 +284,6 @@ public class SchemaScriptsDto {
       if (jsonElement == null) {
         if (!SchemaScriptsDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in SchemaScriptsDto is not found in the empty JSON string", SchemaScriptsDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!SchemaScriptsDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `SchemaScriptsDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
@@ -289,6 +304,9 @@ public class SchemaScriptsDto {
       }
       if ((jsonObj.get("change") != null && !jsonObj.get("change").isJsonNull()) && !jsonObj.get("change").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `change` to be a primitive type in the JSON string but got `%s`", jsonObj.get("change").toString()));
+      }
+      if ((jsonObj.get("index") != null && !jsonObj.get("index").isJsonNull()) && !jsonObj.get("index").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `index` to be a primitive type in the JSON string but got `%s`", jsonObj.get("index").toString()));
       }
   }
 

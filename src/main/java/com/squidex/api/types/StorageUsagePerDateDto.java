@@ -49,7 +49,7 @@ import com.squidex.api.core.JSON;
 /**
  * StorageUsagePerDateDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class StorageUsagePerDateDto {
   public static final String SERIALIZED_NAME_DATE = "date";
   @SerializedName(SERIALIZED_NAME_DATE)
@@ -184,14 +184,6 @@ public class StorageUsagePerDateDto {
       if (jsonElement == null) {
         if (!StorageUsagePerDateDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in StorageUsagePerDateDto is not found in the empty JSON string", StorageUsagePerDateDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!StorageUsagePerDateDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `StorageUsagePerDateDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

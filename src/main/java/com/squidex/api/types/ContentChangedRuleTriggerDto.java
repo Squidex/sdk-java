@@ -53,7 +53,7 @@ import com.squidex.api.core.JSON;
 /**
  * ContentChangedRuleTriggerDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class ContentChangedRuleTriggerDto extends RuleTriggerDto {
   public static final String SERIALIZED_NAME_SCHEMAS = "schemas";
   @SerializedName(SERIALIZED_NAME_SCHEMAS)
@@ -217,14 +217,6 @@ public class ContentChangedRuleTriggerDto extends RuleTriggerDto {
       if (jsonElement == null) {
         if (!ContentChangedRuleTriggerDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in ContentChangedRuleTriggerDto is not found in the empty JSON string", ContentChangedRuleTriggerDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!ContentChangedRuleTriggerDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `ContentChangedRuleTriggerDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

@@ -53,7 +53,7 @@ import com.squidex.api.core.JSON;
 /**
  * UserDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class UserDto {
   public static final String SERIALIZED_NAME_LINKS = "_links";
   @SerializedName(SERIALIZED_NAME_LINKS)
@@ -157,7 +157,7 @@ public class UserDto {
   }
 
   /**
-   * Determines if the user is locked.
+   * Determines if the user is locked. Only available for user managers and the user itself.
    * @return isLocked
    */
   @javax.annotation.Nonnull
@@ -182,7 +182,7 @@ public class UserDto {
   }
 
   /**
-   * Additional permissions for the user.
+   * Additional permissions for the user. Only available for user managers and the user itself.
    * @return permissions
    */
   @javax.annotation.Nonnull
@@ -276,14 +276,6 @@ public class UserDto {
       if (jsonElement == null) {
         if (!UserDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in UserDto is not found in the empty JSON string", UserDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!UserDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `UserDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

@@ -49,8 +49,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * AzureQueueRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class AzureQueueRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_CONNECTION_STRING = "connectionString";
   @SerializedName(SERIALIZED_NAME_CONNECTION_STRING)
@@ -69,7 +71,7 @@ public class AzureQueueRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The connection string to the storage account.
+   * Get connectionString
    * @return connectionString
    */
   @javax.annotation.Nonnull
@@ -86,7 +88,7 @@ public class AzureQueueRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The name of the queue.
+   * Get queue
    * @return queue
    */
   @javax.annotation.Nonnull
@@ -103,7 +105,7 @@ public class AzureQueueRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * Leave it empty to use the full event as body.
+   * Get payload
    * @return payload
    */
   @javax.annotation.Nullable
@@ -199,14 +201,6 @@ public class AzureQueueRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!AzureQueueRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in AzureQueueRuleActionDto is not found in the empty JSON string", AzureQueueRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!AzureQueueRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `AzureQueueRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

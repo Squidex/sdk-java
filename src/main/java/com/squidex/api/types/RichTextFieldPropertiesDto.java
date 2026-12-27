@@ -20,6 +20,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.squidex.api.types.FieldPropertiesDto;
+import com.squidex.api.types.FieldSearchMode;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -52,7 +53,7 @@ import com.squidex.api.core.JSON;
 /**
  * RichTextFieldPropertiesDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class RichTextFieldPropertiesDto extends FieldPropertiesDto {
   public static final String SERIALIZED_NAME_FOLDER_ID = "folderId";
   @SerializedName(SERIALIZED_NAME_FOLDER_ID)
@@ -333,8 +334,11 @@ public class RichTextFieldPropertiesDto extends FieldPropertiesDto {
     openapiFields.add("isRequired");
     openapiFields.add("isRequiredOnPublish");
     openapiFields.add("isHalfWidth");
+    openapiFields.add("isCreateOnly");
     openapiFields.add("editorUrl");
     openapiFields.add("tags");
+    openapiFields.add("searchMode");
+    openapiFields.add("searchPaths");
     openapiFields.add("fieldType");
     openapiFields.add("folderId");
     openapiFields.add("minLength");
@@ -361,14 +365,6 @@ public class RichTextFieldPropertiesDto extends FieldPropertiesDto {
       if (jsonElement == null) {
         if (!RichTextFieldPropertiesDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in RichTextFieldPropertiesDto is not found in the empty JSON string", RichTextFieldPropertiesDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!RichTextFieldPropertiesDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `RichTextFieldPropertiesDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

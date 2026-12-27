@@ -49,8 +49,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * CommentRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class CommentRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)
@@ -66,7 +68,7 @@ public class CommentRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The comment text.
+   * Get text
    * @return text
    */
   @javax.annotation.Nonnull
@@ -83,7 +85,7 @@ public class CommentRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * An optional client name.
+   * Get client
    * @return client
    */
   @javax.annotation.Nullable
@@ -175,14 +177,6 @@ public class CommentRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!CommentRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in CommentRuleActionDto is not found in the empty JSON string", CommentRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!CommentRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `CommentRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

@@ -51,7 +51,7 @@ import com.squidex.api.core.JSON;
 /**
  * BulkUpdateContentsDto
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class BulkUpdateContentsDto {
   public static final String SERIALIZED_NAME_JOBS = "jobs";
   @SerializedName(SERIALIZED_NAME_JOBS)
@@ -149,7 +149,7 @@ public class BulkUpdateContentsDto {
   }
 
   /**
-   * True, to also enrich required fields. Default: false.             
+   * True, to also enrich required fields. Default: false.
    * @return enrichRequiredFields
    */
   @javax.annotation.Nullable
@@ -312,14 +312,6 @@ public class BulkUpdateContentsDto {
       if (jsonElement == null) {
         if (!BulkUpdateContentsDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in BulkUpdateContentsDto is not found in the empty JSON string", BulkUpdateContentsDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!BulkUpdateContentsDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `BulkUpdateContentsDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

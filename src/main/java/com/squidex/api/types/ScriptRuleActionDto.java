@@ -48,8 +48,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * ScriptRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class ScriptRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_SCRIPT = "script";
   @SerializedName(SERIALIZED_NAME_SCRIPT)
@@ -62,7 +64,7 @@ public class ScriptRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The script to render.
+   * Get script
    * @return script
    */
   @javax.annotation.Nonnull
@@ -140,14 +142,6 @@ public class ScriptRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!ScriptRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in ScriptRuleActionDto is not found in the empty JSON string", ScriptRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!ScriptRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `ScriptRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 

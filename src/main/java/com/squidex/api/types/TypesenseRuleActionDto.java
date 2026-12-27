@@ -50,8 +50,10 @@ import com.squidex.api.core.JSON;
 
 /**
  * TypesenseRuleActionDto
+ * @deprecated
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0-SNAPSHOT")
+@Deprecated
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.9.0")
 public class TypesenseRuleActionDto extends RuleActionDto {
   public static final String SERIALIZED_NAME_HOST = "host";
   @SerializedName(SERIALIZED_NAME_HOST)
@@ -76,7 +78,7 @@ public class TypesenseRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The url to the instance or cluster.
+   * Get host
    * @return host
    */
   @javax.annotation.Nonnull
@@ -93,7 +95,7 @@ public class TypesenseRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The name of the index.
+   * Get indexName
    * @return indexName
    */
   @javax.annotation.Nonnull
@@ -110,7 +112,7 @@ public class TypesenseRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The api key.
+   * Get apiKey
    * @return apiKey
    */
   @javax.annotation.Nonnull
@@ -127,7 +129,7 @@ public class TypesenseRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The optional custom document.
+   * Get document
    * @return document
    */
   @javax.annotation.Nullable
@@ -144,7 +146,7 @@ public class TypesenseRuleActionDto extends RuleActionDto {
   }
 
   /**
-   * The condition when to delete the document.
+   * Get delete
    * @return delete
    */
   @javax.annotation.Nullable
@@ -247,14 +249,6 @@ public class TypesenseRuleActionDto extends RuleActionDto {
       if (jsonElement == null) {
         if (!TypesenseRuleActionDto.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
           throw new IllegalArgumentException(String.format("The required field(s) %s in TypesenseRuleActionDto is not found in the empty JSON string", TypesenseRuleActionDto.openapiRequiredFields.toString()));
-        }
-      }
-
-      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
-      // check to see if the JSON string contains additional fields
-      for (Map.Entry<String, JsonElement> entry : entries) {
-        if (!TypesenseRuleActionDto.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `TypesenseRuleActionDto` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 
